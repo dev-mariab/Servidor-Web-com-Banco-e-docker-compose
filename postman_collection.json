@@ -1,0 +1,31 @@
+{
+  "info": {
+    "name": "API Vendas Online",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar produtos",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/itens"
+      }
+    },
+    {
+      "name": "Criar produto",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/itens",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Produto Teste\",\n  \"descricao\": \"Descrição do produto\",\n  \"preco\": 99.90,\n  \"categoria\": \"Teste\",\n  \"estoque\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
